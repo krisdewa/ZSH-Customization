@@ -1,0 +1,71 @@
+# Path to your Oh My Zsh installation.
+export ZSH="$HOME/.oh-my-zsh"
+
+### CONFIG THEME
+
+ZSH_THEME="gnzh"
+#ZSH_THEME="robbyrussell"
+#ZSH_THEME="agnoster"
+
+### END
+
+### Config PLUGIN
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search you-should-use auto-notify eza grc sudo colorize)
+
+# Customizing By KrisDewa
+ZSH_COLORIZE_STYLE="colorful"
+ZSH_TMUX_AUTOSTART=true
+
+# history substring search options
+bindkey '^[[A' history-substring-search-up
+bindkey '^[[B' history-substring-search-down
+
+# auto notify options
+AUTO_NOTIFY_IGNORE+=("evil-winrm")
+
+source $ZSH/oh-my-zsh.sh
+
+### END
+
+### CONFIG PATH
+
+# Created by `pipx` on 2024-03-07 11:28:58
+export PATH="$PATH:/home/hapihacker/.local/bin"
+# PATH Project Discovery Nuclei PDTM
+export PATH="$PATH:/home/hapihacker/go/bin"
+# Generated for pdtm. Do not edit.
+export PATH=$PATH:/home/hapihacker/.pdtm/go/bin
+
+### END
+
+### Config ALIAS
+
+# Alias Customize
+alias nmap='grc nmap'
+alias ls='eza --color=always --group-directories-first --icons'
+alias ll='eza -la --color=always --group-directories-first --icons'
+alias lx='eza -lbhHigUmuSa@'
+
+# Alias Apps
+alias shcheck='python3 ~/tools/shcheck/shcheck.py'
+alias dirsearch='PYTHONWARNINGS="ignore" dirsearch'
+alias smugger='python3 ~/tools/smuggler/smuggler.py'
+alias wafw00f='PYTHONWARNINGS="ignore" wafw00f'
+alias clickjacking='python3 ~/tools/clickjacking/clickjack.py'
+alias gau='getallurls'
+
+### ALIAS Fast CD and CAT
+alias windows_privesc='cd ~/tools/windows_privesc'
+alias notescommand-transfer_file='cat ~/tools/NOTES-Command/command_transfer_file.md'
+alias notescommand-nxc='cat ~/tools/NOTES-Command/command_nxc.md'
+
+### ALIAS TOOLS
+alias username-anarchy='~/tools/username-anarchy/./username-anarchy'
+alias kerbrute='~/tools/./kerbrute_linux_amd64'
+alias targetedKerberoast='~/tools/windows_privesc/targetedKerberoast.py'
+
+### ALIAS TOOLS PKINIT
+alias gettgtpkinit='python3 ~/tools/PKINITtools/gettgtpkinit.py'
+alias getnthash='python3 ~/tools/PKINITtools/getnthash.py'
+
+### END
