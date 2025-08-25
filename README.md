@@ -1,7 +1,23 @@
 # ZSH-Customization
 
-## Customization .zshrc
+## Install ZSH 
+```bash
+sudo apt install zsh
+```
 
+## Install Oh My Zsh
+```bash
+sh -c "$(wget https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"
+```
+## Theme Favorite
+```bash
+gnzh, duellj, darkblood, gnzh, robbyrussell, agnoster
+```
+
+## Customization plugins
+```bash
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search you-should-use auto-notify eza grc sudo colorize)
+```
 
 ## Plugins Usefull:
 
@@ -35,6 +51,11 @@ https://github.com/zsh-users/zsh-history-substring-search
 ```bash
  git clone https://github.com/zsh-users/zsh-history-substring-search ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-history-substring-search
 ```
+```
+# history substring search options
+bindkey '^[[A' history-substring-search-up
+bindkey '^[[B' history-substring-search-down
+```
 ### you-should-use
 https://github.com/MichaelAquilina/zsh-you-should-use
 
@@ -62,3 +83,7 @@ https://github.com/ogham/exa
 ```bash
 sudo apt install exa
 ```
+```
+ZSH_COLORIZE_STYLE="colorful"
+```
+
