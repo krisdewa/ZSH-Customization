@@ -1,10 +1,14 @@
 # ZSH-Customization
 
-## Install ZSH 
+## Install Zsh Shell
+To install the Zsh shell, run the following command:
 ```bash
-sudo apt install zsh
+sudo apt install zsh*
 ```
-
+## Set Zsh as the Default Shell
+```bash
+chsh -s $(which zsh)
+```
 ## Install Oh My Zsh
 ```bash
 sh -c "$(wget https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"
